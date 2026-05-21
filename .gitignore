@@ -7,6 +7,8 @@ Manifest.toml
 nvim/.config/nvim/lazy-lock.json
 ssh/dot-ssh/*key*
 ssh/dot-ssh/*token*
+CLAUDE.md
+*.cache
 
 /ssh/dot-ssh/known_hosts*
 /local/dot-local/bin/*
