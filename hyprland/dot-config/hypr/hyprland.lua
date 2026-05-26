@@ -239,10 +239,10 @@ hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 
 -- Resize window
-hl.bind(mainMod .. " + ALT + H", hl.dsp.window.resize({ x = -50, y = 0 }))
-hl.bind(mainMod .. " + ALT + L", hl.dsp.window.resize({ x = 50,  y = 0 }))
-hl.bind(mainMod .. " + ALT + K", hl.dsp.window.resize({ x = 0,   y = -50 }))
-hl.bind(mainMod .. " + ALT + J", hl.dsp.window.resize({ x = 0,   y = 50 }))
+hl.bind(mainMod .. " + ALT + H", hl.dsp.window.resize({ x = -50, y = 0, relative=true }))
+hl.bind(mainMod .. " + ALT + L", hl.dsp.window.resize({ x = 50,  y = 0, relative=true }))
+hl.bind(mainMod .. " + ALT + K", hl.dsp.window.resize({ x = 0,   y = -50, relative=true }))
+hl.bind(mainMod .. " + ALT + J", hl.dsp.window.resize({ x = 0,   y = 50, relative=true }))
 
 -- Workspaces
 for i = 1, 10 do
