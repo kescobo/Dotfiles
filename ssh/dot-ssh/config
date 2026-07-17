@@ -2,6 +2,9 @@ Host hopper
     User kevin
     IdentityFile /home/kevin/.ssh/hopper-key
     HostName 10.131.0.41
+Host code.bonhamlab.bio
+    User git
+    IdentityFile /home/kevin/.ssh/forgejo-key
 Host github.com
     User git
     IdentityFile /home/kevin/.ssh/github-key
@@ -32,11 +35,13 @@ Host tuftsxfer
     IdentityFile /home/kevin/.ssh/tuftshpc-key
     HostName xfer.pax.tufts.edu
 Host dogen
-    HostName 130.64.46.214
+    HostName dhcp-130-64-46-214.boston.tufts.edu
     User kevin
     IdentityFile /home/kevin/.ssh/dogen-key
+    LocalForward 9384 localhost:9384
 Host denbi
     HostName 129.70.51.6
     User ubuntu
     IdentityFile /home/kevin/.ssh/denbi-key
     Port 31968
+
