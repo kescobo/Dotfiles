@@ -39,6 +39,11 @@ Host dogen
     User kevin
     IdentityFile /home/kevin/.ssh/dogen-key
     LocalForward 9384 localhost:9384
+Host thoreau
+    HostName 130.64.46.78
+    User kevin
+    IdentityFile /home/kevin/.ssh/thoreau-key
+    LocalForward 9384 localhost:9384
 Host denbi
     HostName 129.70.51.6
     User ubuntu
