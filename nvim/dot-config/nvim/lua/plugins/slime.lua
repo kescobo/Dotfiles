@@ -4,7 +4,8 @@ return {
         "jpalardy/vim-slime",
         keys = {
             { "<leader>rc", "<cmd>SlimeConfig<cr>",               desc = "Slime Config" },
-            { "<leader>rr", "<Plug>SlimeSendCell<BAR>/^# %%<CR>", desc = "Slime Send Cell" },
+            { "<leader>rr", "<Plug>SlimeSendCell<BAR>/^# %%<CR>", desc = "Slime Send Cell", remap = true },
+            { "<leader>rf", "<Plug>SlimeMotionSendaf",            desc = "Slime Send Function", remap = true },
         },
         init = function()
             vim.g.slime_target = "tmux"

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(git remote*)",
+      "Bash(ls*)",
+      "Bash(cat*)",
+      "Bash(head*)",
+      "Bash(tail*)",
+      "Bash(grep*)",
+      "Bash(find*)",
+      "Bash(xargs grep*)",
+      "Bash(xargs cat*)",
+      "Bash(xargs head*)",
+      "Bash(xargs tail*)",
+      "Bash(xargs ls*)",
+      "Bash(pwd)",
+      "Bash(echo*)",
+      "Bash(stow -n*)",
+      "Read",
+      "Grep",
+      "Glob",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}

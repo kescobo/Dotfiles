@@ -3,5 +3,6 @@ return {
   opts = {
     auto_cmd = true,
     override_editorconfig = true,
+    filetype_exclude = { "netrw", "tutor", "julia", "quarto", "markdown" },
   },
 }

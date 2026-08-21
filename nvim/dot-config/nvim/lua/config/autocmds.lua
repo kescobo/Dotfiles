@@ -22,3 +22,11 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
+-- No diagnostics in markdown/quarto by default (toggle with <leader>ud)
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "markdown", "quarto" },
+  callback = function(args)
+    vim.diagnostic.enable(false, { bufnr = args.buf })
+  end,
+})
+
