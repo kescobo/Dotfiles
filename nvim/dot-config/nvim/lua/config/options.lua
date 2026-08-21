@@ -10,15 +10,9 @@ opt.swapfile = false
 opt.backup = false
 opt.undodir = os.getenv("HOME") .. "/.local/share/undodir"
 
+-- installed via: julia -e 'using Pkg; Pkg.Apps.add(; url="https://github.com/aviatesk/JETLS.jl", rev="release")'
 vim.lsp.config("jetls", {
-  cmd = {
-    "julia",
-    "--startup-file=no",
-    "--history-file=no",
-    "--project=/home/kevin/.julia/environments/jetls/",
-    "--threads=auto",
-    "/home/kevin/.julia/dev/JETLS/runserver.jl",
-  },
+  cmd = { "jetls", "serve" },
   filetypes = { "julia" },
 })
 vim.lsp.enable("jetls")

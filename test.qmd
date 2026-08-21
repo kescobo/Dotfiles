@@ -1,0 +1,18 @@
+
+```{julia}
+if condition
+    block
+elseif condition
+    block
+else
+    block
+end
+
+
+func
+
+function name(arguments)
+    :   
+end
+```
+

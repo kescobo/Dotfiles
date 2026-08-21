@@ -8,4 +8,14 @@ uuid = "36286069-a8d2-477d-b871-70fac298da0d"
 
     [deps.ActualImport.apps.actualimport]
     julia_command = "/home/kevin/Dotfiles/julia/.julia/juliaup/julia-1.12.0-beta2+0.x64.linux.gnu/bin/julia"
-    julia_version = "1.12.0-beta2"
+
+[[deps.JETLS]]
+git-tree-sha1 = "d735941a56dc38f3679d2dae78941f46fe323cd1"
+repo-rev = "release"
+repo-url = "https://github.com/aviatesk/JETLS.jl"
+uuid = "a3b70258-0602-4ee2-b5a6-54c2470400db"
+version = "2026.8.7"
+
+    [deps.JETLS.apps.jetls]
+    julia_command = "/home/kevin/.julia/juliaup/julia-1.12.6+0.x64.linux.gnu/bin/julia"
+    julia_flags = ["--startup-file=no", "--history-file=no", "--threads=auto"]
