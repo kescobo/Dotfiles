@@ -21,11 +21,18 @@ return {
     },
   },
   {
-    -- auto-inserts "end" after function/if/for/etc, VS Code-style.
-    -- Note: does not work inside julia fences in .qmd files -- that's an
-    -- upstream bug (github.com/RRethy/nvim-treesitter-endwise), not something
-    -- fixable from config; see the drafted issue in the scratchpad.
-    "RRethy/nvim-treesitter-endwise",
+    -- auto-inserts "end" after function/if/for/etc, VS Code-style; also works
+    -- inside injected code (e.g. a julia fence in a quarto file).
+    -- Using a fork with two fixes for upstream bugs that otherwise break the
+    -- injected-language case entirely (confirmed working end-to-end):
+    -- 1. is_supported() only recognized an injections-query capture literally
+    --    named "language", not nvim-treesitter's actual "injection.language".
+    -- 2. endwise() looked up the node via vim.treesitter.get_node({lang=...}),
+    --    which discards the buffer's cached parser and reparses the *entire*
+    --    buffer as the injected language when it differs from the buffer's
+    --    own -- nonsense for anything but top-level. Fixed to use the already
+    --    -resolved injected LanguageTree's node_for_range() instead.
+    "kescobo/nvim-treesitter-endwise",
     dependencies = { "nvim-treesitter/nvim-treesitter" },
     -- the plugin wires itself up via its own FileType autocmd (registered
     -- inside init()), so it must be loaded *at* FileType -- lazy.nvim replays
