@@ -35,10 +35,10 @@ Host tuftsxfer
     IdentityFile /home/kevin/.ssh/tuftshpc-key
     HostName xfer.pax.tufts.edu
 Host dogen
-    HostName dhcp-130-64-46-214.boston.tufts.edu
+    HostName 130.64.46.214
     User kevin
     IdentityFile /home/kevin/.ssh/dogen-key
-    LocalForward 9384 localhost:9384
+    RequestTTY yes
 Host thoreau
     HostName 130.64.46.78
     User kevin
@@ -49,4 +49,11 @@ Host denbi
     User ubuntu
     IdentityFile /home/kevin/.ssh/denbi-key
     Port 31968
-
+Host hetzner
+    HostName 167.233.140.224
+    User kevin
+    IdentityFile /home/kevin/.ssh/hetzner-key
+Host hetzroot
+    HostName 167.233.140.224
+    User root
+    IdentityFile /home/kevin/.ssh/hetzner-key
