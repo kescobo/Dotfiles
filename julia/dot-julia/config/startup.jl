@@ -1,6 +1,11 @@
 ENV["JULIA_EDITOR"] = "nvim"
 ENV["JULIA_PKG_USE_CLI_GIT"] = true
 
+# Load Pkg before REPL hooks can trigger its extension during interface setup.
+if isinteractive()
+    import Pkg
+end
+
 atreplinit() do repl
     @eval using Revise
     # @eval using About
@@ -50,3 +55,4 @@ atreplinit() do repl
         end
     end
 end
+
